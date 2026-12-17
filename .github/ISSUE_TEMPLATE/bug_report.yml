@@ -1,0 +1,60 @@
+name: 问题反馈
+description: 启动器报错、崩溃，或者用起来不对劲
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: 提交前先搜一下已有的 Issue，可能已经有人反馈过了。
+  - type: input
+    id: version
+    attributes:
+      label: 启动器版本
+      placeholder: 例如 0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: 系统
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: 系统版本
+      placeholder: 例如 Windows 11 24H2、macOS 15.2
+  - type: input
+    id: game-version
+    attributes:
+      label: 游戏版本
+      description: 跟游戏无关的问题可以不填
+      placeholder: 例如 1.21.4 Fabric
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 问题描述
+      description: 发生了什么，你本来期望的是什么
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开…
+        2. 点击…
+        3. 然后…
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志
+      description: 启动器日志或游戏崩溃报告，内容太长可以直接把文件拖进来
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充
+      description: 截图或其他你觉得有用的信息
