@@ -1,0 +1,21 @@
+name: 功能建议
+description: 想要的新功能，或者觉得哪里可以改进
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: 想要什么
+      description: 希望启动器加上什么，或者哪里可以做得更好
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么需要
+      description: 在什么情况下会用到，现在是怎么解决的
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充
+      description: 参考截图或其他信息
